@@ -1,0 +1,5 @@
+numbers = list(range(1,10))
+print(numbers[:4])
+print(numbers[-3:])
+print(numbers[1::2])
+print(numbers[::-1])
